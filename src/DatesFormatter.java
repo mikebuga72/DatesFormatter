@@ -11,8 +11,12 @@ public class DatesFormatter {
         SimpleDateFormat dayOfMonthFormat = new SimpleDateFormat("d");
         String dayOfMonth = dayOfMonthFormat.format(currentDay);
 
+        SimpleDateFormat monthFormat = new SimpleDateFormat("MMMM");
+        String month = monthFormat.format(currentDay);
+
         System.out.println("Current Day of Week: " + dayOfWeek);
         System.out.println("Current Day of Month: " + dayOfMonth);
+        System.out.println("Current Month: " + month);
 
 
 
