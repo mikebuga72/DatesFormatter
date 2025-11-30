@@ -3,16 +3,16 @@ import java.util.Date;
 
 public class DatesFormatter {
     public static void main(String[] args) {
-        Date currentDay = new Date();
+        Date currentDate = new Date();
 
         SimpleDateFormat dayOfWeekFormat = new SimpleDateFormat("EEEE");
-        String dayOfWeek = dayOfWeekFormat.format(currentDay);
+        String dayOfWeek = dayOfWeekFormat.format(currentDate);
 
         SimpleDateFormat dayOfMonthFormat = new SimpleDateFormat("d");
-        String dayOfMonth = dayOfMonthFormat.format(currentDay);
+        String dayOfMonth = dayOfMonthFormat.format(currentDate);
 
         SimpleDateFormat monthFormat = new SimpleDateFormat("MMMM");
-        String month = monthFormat.format(currentDay);
+        String month = monthFormat.format(currentDate);
 
         System.out.println("Current Day of Week: " + dayOfWeek);
         System.out.println("Current Day of Month: " + dayOfMonth);
