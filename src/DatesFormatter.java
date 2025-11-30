@@ -8,7 +8,11 @@ public class DatesFormatter {
         SimpleDateFormat dayOfWeekFormat = new SimpleDateFormat("EEEE");
         String dayOfWeek = dayOfWeekFormat.format(currentDay);
 
+        SimpleDateFormat dayOfMonthFormat = new SimpleDateFormat("d");
+        String dayOfMonth = dayOfMonthFormat.format(currentDay);
+
         System.out.println("Current Day of Week: " + dayOfWeek);
+        System.out.println("Current Day of Month: " + dayOfMonth);
 
 
 
